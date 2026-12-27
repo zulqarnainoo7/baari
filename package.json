@@ -1,0 +1,45 @@
+{
+  "name": "baari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A live token queue for clinics, salons and repair shops. Patients follow their turn on their own phone.",
+  "license": "MIT",
+  "author": "Muhammad ZulqarNain (https://zulqarnain-dev.netlify.app)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "npm run build:queue && concurrently -k -n api,web -c yellow,green \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm run dev -w apps/api",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build:queue && npm run build -w apps/api && npm run build -w apps/web",
+    "build:queue": "npm run build -w packages/queue",
+    "build:demo": "npm run build:queue && npm run build:demo -w apps/web",
+    "start": "node apps/api/dist/main.js",
+    "test": "npm run test:queue && npm run test:api",
+    "test:queue": "npm run test -w packages/queue",
+    "test:api": "npm run build:queue && npm run test -w apps/api",
+    "test:e2e": "npm run build && npm run test:e2e -w apps/web",
+    "lint": "eslint . && prettier --check . && npm run typecheck",
+    "typecheck": "npm run build:queue && npm run typecheck -w apps/api && npm run typecheck -w apps/web",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "concurrently": "^10.1.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-vue": "^10.14.0",
+    "pg": "^8.23.1",
+    "prettier": "^3.10.3",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2",
+    "web-push": "^3.6.7"
+  }
+}

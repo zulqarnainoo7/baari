@@ -1,0 +1,33 @@
+{
+  "name": "@baari/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@baari/queue": "^1.0.0",
+    "@fontsource-variable/archivo": "^6.0.0",
+    "qrcode": "^1.5.4",
+    "three": "^0.188.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/smtp-server": "^3.5.13",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "smtp-server": "^3.23.4",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:demo": "vite build --mode demo --outDir dist-demo",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "test:e2e": "playwright test"
+  }
+}
