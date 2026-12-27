@@ -38,25 +38,32 @@ A live token queue for clinics, salons and repair shops. Visitors get a number o
 
 You need [Node.js](https://nodejs.org) 22.12 or newer and [PostgreSQL](https://www.postgresql.org/download/) 14 or newer, running on your computer.
 
-**1. Install the packages**
+**1. Get the code**
+
+```
+git clone https://github.com/zulqarnainoo7/baari.git
+cd baari
+```
+
+**2. Install the packages**
 
 ```
 npm install
 ```
 
-**2. Create the settings file.** This makes `.env` with your own secret keys, then stops and asks for the database password.
+**3. Create the settings file.** This makes `.env` with your own secret keys, then stops and asks for the database password.
 
 ```
 npm run setup
 ```
 
-**3. Open `.env` and replace `YOUR_PASSWORD`** with your PostgreSQL password. Write symbols percent-encoded: `@` is `%40` and `#` is `%23`. Then run setup again to create the database:
+**4. Open `.env` and replace `YOUR_PASSWORD`** with your PostgreSQL password. Write symbols percent-encoded: `@` is `%40` and `#` is `%23`. Then run setup again to create the database:
 
 ```
 npm run setup
 ```
 
-**4. Start the app**
+**5. Start the app**
 
 ```
 npm run dev
