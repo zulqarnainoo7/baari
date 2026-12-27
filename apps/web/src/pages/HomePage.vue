@@ -123,7 +123,8 @@ function next() {
     </main>
 
     <footer class="page border-t border-rule py-6 text-soft">
-      Baari means "turn" in Urdu. Free and open source, by
+      Baari means "turn" in Urdu. Free and
+      <a class="underline" href="https://github.com/zulqarnainoo7/baari">open source</a>, by
       <a class="underline" href="https://zulqarnain-dev.netlify.app">Muhammad ZulqarNain</a>.
     </footer>
   </div>

@@ -145,7 +145,7 @@ Baari stores a first name and a number, and an email or a browser address only i
 - The internet must work at the reception. If it stops, the desk shows this and its buttons are off until it returns. Phones keep the last known number and say how old it is.
 - iPhones allow alerts only after the page is added to the home screen. Email works without that.
 - An alert can arrive late or not at all, because Google, Apple and Mozilla deliver it. The page says to keep it open when no alert is set.
-- Alerts were tested with a browser's own push tool, not yet with many different phones.
+- Real alerts were tested in desktop Chrome, not yet on phones.
 
 ## License
 
